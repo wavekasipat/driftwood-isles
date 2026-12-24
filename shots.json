@@ -1,0 +1,6 @@
+[
+  { "name": "1-village-day.jpg", "query": "?shot=village&seed=7" },
+  { "name": "2-forest-path.jpg", "query": "?shot=forest&seed=7" },
+  { "name": "3-coast-dusk.jpg", "query": "?shot=dusk&seed=7" },
+  { "name": "4-lantern-night.jpg", "query": "?shot=night&seed=7" }
+]
